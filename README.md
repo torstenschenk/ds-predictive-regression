@@ -1,6 +1,6 @@
 # Predictive Regression
 
-In this repo we will have a look at various topics related to linear regression. We will start with having a look at polynomial regression. Afterwards we will learn about two different regularization methods. 
+In this repo we will have a look at various topics related to linear regression. We will start with having a look at polynomial regression. Afterwards we will learn about two different regularization methods.
 
 ### The way to success:
 
