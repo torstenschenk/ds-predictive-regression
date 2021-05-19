@@ -1,13 +1,14 @@
 # Predictive Regression
 
-In this repo we will have a look at various topics related to linear regression. We will start with having a look at polynomial regression. Afterwards we will learn about two different regularization methods.
+In this repo we will have a look at various topics related to linear regression. We will start with a notebook on how to perform linear regression with [scikit-learn](https://scikit-learn.org/stable/). Afterwards we will have a look at polynomial regression and learn about two different regularization methods.
 
 ### The way to success:
 
 Please work in pairs through all the notebooks in this particular order:
 
-1. [Polynomial_Regression](1_Polynomial_Regression.ipynb)
-2. [Regularizations](2_Regularization.ipynb)
+1. [Linear Regression](1_Linear_Regression_scikit-learn.ipynb)
+2. [Polynomial_Regression](2_Polynomial_Regression.ipynb)
+3. [Regularizations](3_Regularization.ipynb)
 
 Keep in mind, you succeed better as a team. There are NO stupid questions! If you already feel comfortable with the concepts, you might even learn more from teaching them!
 
