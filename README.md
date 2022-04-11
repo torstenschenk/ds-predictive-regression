@@ -26,7 +26,7 @@ Same procedure as last time...
 Use the requirements file in this repo to create a new environment.
 
 ```BASH
-pyenv local 3.9.4
+pyenv local 3.9.8
 python -m venv .venv
 ```
 activate the environment and install the libraries
