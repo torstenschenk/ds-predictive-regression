@@ -26,7 +26,7 @@ Same procedure as last time...
 Use the requirements file in this repo to create a new environment.
 
 ```BASH
-pyenv local 3.9.4
+pyenv local 3.11.3
 python -m venv .venv
 ```
 activate the environment and install the libraries
@@ -36,4 +36,4 @@ pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-*Note: If there are errors duing environment setup, try removing the versions from the failing packages in the requirements file. M1 shizzle.*
+*Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file. M1 shizzle.*
