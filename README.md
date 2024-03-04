@@ -1,3 +1,5 @@
+[![Shipping files](https://github.com/neuefische/ds-predictive-regression/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-predictive-regression/actions/workflows/workflow-02.yml)
+
 # Predictive Regression
 
 In this repo we will have a look at various topics related to working with data when training a model for prediction (vs just for exploration). When working with data we need to be aware that we never really have all the data, so we need our experiments to approximate as much as possible what the results would be if we had all the data. Our models will never be perfect, but we want them to achieve a good balance between bias and variance:
